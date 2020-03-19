@@ -39,7 +39,7 @@ The QoE is the measure of the delight or annoyance of a customer's experiences w
   1. Image resolution: The better the streamed resolution, the better the quality of experience.
   2. Buffer length: In streaming applications, the buffer is the locally available content’s data. When the buffer is empty, the client pauses and waits for enough data to be received before resuming (_re-buffering_), which impacts negatively the user experience.
 
-![Edge Computing CDN - Simple Architecture](https://raw.githubusercontent.com/Ressource-Allocation/CDN-Transcode-Sample/master/https://raw.githubusercontent.com/Ressource-Allocation/CDN-Transcode-Sample/master/https://raw.githubusercontent.com/Ressource-Allocation/CDN-Transcode-Sample/master/doc/diagrams/EC-CDN-simple-architecture.png)<br/>
+![Edge Computing CDN - Simple Architecture](https://raw.githubusercontent.com/Ressource-Allocation/CDN-Transcode-Sample/master/doc/diagrams/EC-CDN-simple-architecture.png)<br/>
 **Figure 2** - General infrastructure
 
 These experiments will be made on the edge node of a minimal edge computing CDN infrastructure composed of one cloud node and one edge node (Figure 2). The first one will contain the entire library though its bandwidth to the clients will be limited, as in real-life applications. The edge node will not be restricted in terms of bandwidth but it will only have the most popular content of the library.
