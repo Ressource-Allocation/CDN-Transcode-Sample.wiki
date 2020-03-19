@@ -2,9 +2,20 @@
 
 This is the wiki for Ressource-Allocation's fork of _CDN-Transcode-Sample_ by OpenVisualCloud.
 
-The goal with this project is to take it apart in order to construct a simple edge computing CDN with one cloud node and one edge node. This type of configuration usually looks like the following, where both the cloud and edge nodes have their content fully transcoded in every format, ready to be streamed to the clients:
+_[Go to the original wiki](https://github.com/OpenVisualCloud/CDN-Transcode-Sample/wiki)_
+
+The goal with this project is to edit the source code and add the following features in order to take measures for research purposes:
+
+1. Transcoding modes
+    - Offline: Automatically transcode the library in every configurations
+    - Online: Transcode the video on-demand in the requested configuration (no cache)
+2. Switch mode
 
 
+
+
+
+***
 
 ## Quick background
 
