@@ -1,9 +1,9 @@
-These are the steps we did to deploy our instance of the CDN. They are all taken from the original project's documentation.
+These are the steps we follow to deploy our instance of the CDN. They are all taken from the original project's documentation.
 
 ## Requirements
 
-We are using an **Ubuntu Server 18.04** virtual machine with **8 cpu** cores and **8GB** of RAM, with no graphics card.
-We are executing these commands from a sudo-authorized user named _media_ created by running these commands with the **root user**.
+We are using an **Ubuntu Server 18.04** virtual machine with **8 cpu** cores, **8GB** of RAM and no graphics card.
+We are executing these steps from a sudo-authorized user named _media_, created by the **root user** like so.
 
 ```shell
 adduser media
@@ -15,13 +15,13 @@ adduser media sudo
 
 ### 0. Clone the repository
 
-We did it from our home directory (`/home/media`).
+We did it from the user's directory (`/home/media`).
 
 ```shell
 git clone git@github.com:Ressource-Allocation/CDN-Transcode-Sample.git
 ```
 
-### 1. Install the third-party dependency Libraries and tools
+### 1. Install the third-party dependency libraries and tools
 
 ```shell
 cd ~/CDN-Transcode-Sample
@@ -43,23 +43,24 @@ make
 
 ### 0. Setup Kubernetes master node
 
-Be careful as the last command takes **the current user name**, which is not necessarily _media_.
+Be careful as **the last two commands take the current user name**, which is not necessarily _media_.
 
 ```shell
 cd ~/CDN-Transcode-Sample
 sudo -E ./script/Kubernetes_setup_master.sh
 sudo sed -i '/- kube-apiserver/a\\    - --service-node-port-range=1-65535' /etc/kubernetes/manifests/kube-apiserver.yaml
+mkdir ~/.kube 2>/dev/null
 sudo chown media:media /home/media/.kube/
 ```
 
 ### 1. Start the service
 
-Our configuration can be found [here](https://github.com/Ressource-Allocation/CDN-Transcode-Sample/wiki/Deployment-configuration).
-
 ```shell
 cd ~/CDN-Transcode-Sample/build
 sudo make start_kubernetes
 ```
+
+Our configuration can be found [here](https://github.com/Ressource-Allocation/CDN-Transcode-Sample/wiki/Deployment-configuration).
 
 ### 2. Stop the service
 
@@ -67,3 +68,5 @@ sudo make start_kubernetes
 cd ~/CDN-Transcode-Sample/build
 sudo make stop_kubernetes
 ```
+
+_- written on March 19, 2020_
