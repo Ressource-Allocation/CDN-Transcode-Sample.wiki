@@ -2,6 +2,12 @@
 
 [Home](https://github.com/Ressource-Allocation/CDN-Transcode-Sample/wiki)
 
+## Deployment
+
+[Steps](https://github.com/Ressource-Allocation/CDN-Transcode-Sample/wiki/Deployment)
+
+[Deployment configuration](https://github.com/Ressource-Allocation/CDN-Transcode-Sample/wiki/Deployment-configuration)
+
 ## Observations
 
 [Index](https://github.com/Ressource-Allocation/CDN-Transcode-Sample/wiki/Observations)
