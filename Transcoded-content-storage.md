@@ -15,4 +15,4 @@ Here are the paths for the included video file _bbb_sunflower_1080p_30fps_normal
 
 `<chunk #>`, for both, corresponds to the chunk number as decided by the transcoding function. For Dash it's written in 5 digits (e.g. 00056), for HLS it's 3 (e.g. 056).
 
-_- Written on the 2020-03-19_
+_- written on March 19, 2020_
