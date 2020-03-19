@@ -9,7 +9,7 @@ Here are the paths for the included video file _bbb_sunflower_1080p_30fps_normal
     - Chunks: `volume/video/hls/bbb_sunflower_1080p_30fps_normal.mp4/<resolution>p-<chunk #>.ts`
     - Manifest: `volume/video/hls/bbb_sunflower_1080p_30fps_normal.mp4/index.m3u8`
 
-`<ID>`, for Dash, corresponds to the attribute _id_ of the <Representation> tag in the Dash manifest. Here they are set to numbers (starting from 1), the representation with the highest bitrate has the lowest number id.
+`<ID>`, for Dash, corresponds to the attribute _id_ of the <Representation> tag in the Dash manifest. Here they are set to numbers (starting from 0), the representation with the highest bitrate has the lowest number id.
 
 `<resolution>`, for HLS corresponds to the height in pixel for this stream. It serves the same purpose as `<ID>` for Dash.
 
