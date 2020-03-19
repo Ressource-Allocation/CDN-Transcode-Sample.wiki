@@ -30,3 +30,5 @@ service/kafka-service created
 deployment.extensions/zookeeper-service created
 deployment.extensions/redis-service created
 ```
+
+_- written on March 19, 2020_
