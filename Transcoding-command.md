@@ -40,5 +40,8 @@ _- written on March 19, 2020_
 [`abr_hls_dash.py`]: https://github.com/Ressource-Allocation/CDN-Transcode-Sample/blob/master/xcode-server/software/abr_hls_dash.py
 
 
+`ovc_software_transcode_service`: handles vod service (not live) and realizes transcoding ... bla bla ==> NEED FOR A SCHEMA.
+
 # TODO:
 Ajouter un schéma
+
