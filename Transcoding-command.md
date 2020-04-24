@@ -38,3 +38,7 @@ _- written on March 19, 2020_
 
 [`main.py`]: https://github.com/Ressource-Allocation/CDN-Transcode-Sample/blob/master/xcode-server/software/main.py
 [`abr_hls_dash.py`]: https://github.com/Ressource-Allocation/CDN-Transcode-Sample/blob/master/xcode-server/software/abr_hls_dash.py
+
+
+# TODO:
+Ajouter un schéma
