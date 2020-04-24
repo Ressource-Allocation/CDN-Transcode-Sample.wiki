@@ -41,6 +41,7 @@ _- written on March 19, 2020_
 
 
 `ovc_software_transcode_service`: handles vod service (not live) and realizes transcoding ... bla bla ==> NEED FOR A SCHEMA.
+Mettre en évidence dans le schéma le volume et les conteneurs qui l'utilise.
 
 # TODO:
 Ajouter un schéma
