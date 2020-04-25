@@ -69,4 +69,4 @@ cd ~/CDN-Transcode-Sample/build
 sudo make stop_kubernetes
 ```
 
-_- written on March 19, 2020_
+_- last updated on April 25, 2020_
