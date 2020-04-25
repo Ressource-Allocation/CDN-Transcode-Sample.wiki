@@ -49,7 +49,7 @@ Be careful as **the last two commands take the current user name**, which is not
 cd ~/CDN-Transcode-Sample
 sudo -E ./script/Kubernetes_setup_master.sh
 sudo sed -i '/- kube-apiserver/a\\    - --service-node-port-range=1-65535' /etc/kubernetes/manifests/kube-apiserver.yaml
-mkdir ~/.kube 2>/dev/null
+mkdir ~/.kube &>/dev/null
 sudo chown media:media /home/media/.kube/
 ```
 
