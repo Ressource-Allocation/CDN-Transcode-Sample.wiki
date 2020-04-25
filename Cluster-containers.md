@@ -4,11 +4,11 @@ The first five listed containers are the ones corresponding to the services abov
 
 | CONTAINER ID | IMAGE | REPOSITORY | NAMES | COMMAND |
 |--------------|----------------------|------------------------------------|---------------------------------------------------------------------------------------------------------------------|----------------------------------------------------|
-| f2e840e1a504 | wurstmeister/kafka |  | k8s_kafka-service_kafka-service-6cdb58b9ff-hq87h_default_5650f1cd-da10-4059-94a6-1e62a35fbc0a_1 | start-kafka.sh |
-| 86a9724f8cdd | redis |  | k8s_redis-service_redis-service-5bd66d7c69-x5mxt_default_662d3622-c82f-46b0-85f0-dc2f72906755_0 | docker-entrypoint.sh redis-server |
-| a306695dbd31 | zookeeper |  | k8s_zookeeper-service_zookeeper-service-5c49ddd64c-4jrnv_default_91e7bd4e-14a7-42fd-9db2-42a7fecc781b_0 | /docker-entrypoint.sh zkServer.sh start-foreground |
-| a6d50db41476 | f9376525a08a | ovc_cdn_service | k8s_cdn-service_cdn-service-7c9f6fcb4b-z2vvc_default_07647979-9b15-4e9b-81bc-8eb768479d13_0 | bash -c /home/main.py&/usr/local/sbin/nginx |
-| 24f8c4c4d954 | c80a60537141 | ovc_software_transcode_service | k8s_vod0-service_vod0-service-856777d865-8n584_default_25b9f570-928e-4f4e-a4ed-8ce1e571fa54_0 | bash -c /home/main.py |
+| **f2e840e1a504** | **wurstmeister/kafka** |  | **k8s_kafka-service_kafka-service-6cdb58b9ff-hq87h_default_5650f1cd-da10-4059-94a6-1e62a35fbc0a_1** | **start-kafka.sh** |
+| **86a9724f8cdd** | **redis** |  | **k8s_redis-service_redis-service-5bd66d7c69-x5mxt_default_662d3622-c82f-46b0-85f0-dc2f72906755_0** | **docker-entrypoint.sh redis-server** |
+| **a306695dbd31** | **zookeeper** |  | **k8s_zookeeper-service_zookeeper-service-5c49ddd64c-4jrnv_default_91e7bd4e-14a7-42fd-9db2-42a7fecc781b_0** | **/docker-entrypoint.sh zkServer.sh start-foreground** |
+| **a6d50db41476** | **f9376525a08a** | **ovc_cdn_service** | **k8s_cdn-service_cdn-service-7c9f6fcb4b-z2vvc_default_07647979-9b15-4e9b-81bc-8eb768479d13_0** | **bash -c /home/main.py&/usr/local/sbin/nginx** |
+| **24f8c4c4d954** | **c80a60537141** | **ovc_software_transcode_service** | **k8s_vod0-service_vod0-service-856777d865-8n584_default_25b9f570-928e-4f4e-a4ed-8ce1e571fa54_0** | **bash -c /home/main.py** |
 | 3b555e79229c | k8s.gcr.io/pause:3.1 |  | k8s_POD_redis-service-5bd66d7c69-x5mxt_default_662d3622-c82f-46b0-85f0-dc2f72906755_0 | /pause |
 | d92f64c6af3b | k8s.gcr.io/pause:3.1 |  | k8s_POD_zookeeper-service-5c49ddd64c-4jrnv_default_91e7bd4e-14a7-42fd-9db2-42a7fecc781b_0 | /pause |
 | 057c4cdda033 | k8s.gcr.io/pause:3.1 |  | k8s_POD_cdn-service-7c9f6fcb4b-z2vvc_default_07647979-9b15-4e9b-81bc-8eb768479d13_0 | /pause |
