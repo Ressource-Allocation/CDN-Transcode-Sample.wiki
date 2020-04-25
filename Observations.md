@@ -3,5 +3,8 @@ Here are some observations conducted on the original source code as deployed on 
 1. Transcoding
     1. [Transcoding command](https://github.com/Ressource-Allocation/CDN-Transcode-Sample/wiki/Transcoding-command)
     2. [Transcoded content storage](https://github.com/Ressource-Allocation/CDN-Transcode-Sample/wiki/Transcoded-content-storage)
+2. Cluster (work in progress)
+    1. [Architecture](https://github.com/Ressource-Allocation/CDN-Transcode-Sample/wiki/Cluster-architecture)
+    2. [Containers list](https://github.com/Ressource-Allocation/CDN-Transcode-Sample/wiki/Cluster-containers)
 
-_- written on March 19, 2020_
+_- last updated on April 26, 2020_
