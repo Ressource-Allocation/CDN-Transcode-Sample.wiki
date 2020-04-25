@@ -62,6 +62,8 @@ When deployed, it is executed with the command `bash -c /home/main.py`.
 This executes [`/xcode-server/software/main.py`](https://github.com/Ressource-Allocation/CDN-Transcode-Sample/blob/master/xcode-server/software/main.py) in the foreground and keeps the CT alive until it is manually stopped (infinite loop).  
 The service's role is to transcode a video when the associated stream (DASH or HLS) is requested. For more information on the transcoding process, refer to the pages related to transcoding of the [Observation section](https://github.com/Ressource-Allocation/CDN-Transcode-Sample/wiki/Observations).
 
+_- WIP - Last edited on April 26, 2020_
+
 [1]: https://en.wikipedia.org/wiki/Redis
 [2]: https://en.wikipedia.org/wiki/Apache_ZooKeeper
 [3]: https://en.wikipedia.org/wiki/Apache_Kafka
