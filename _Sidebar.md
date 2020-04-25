@@ -20,4 +20,4 @@
 ### II. Cluster (WIP)
 
 1. [Architecture](https://github.com/Ressource-Allocation/CDN-Transcode-Sample/wiki/Cluster-architecture)
-2. [Containers](https://github.com/Ressource-Allocation/CDN-Transcode-Sample/wiki/Cluster-containers)
+2. [Containers list](https://github.com/Ressource-Allocation/CDN-Transcode-Sample/wiki/Cluster-containers)
