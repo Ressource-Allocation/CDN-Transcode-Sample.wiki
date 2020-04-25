@@ -43,14 +43,14 @@ make
 
 ### 0. Setup Kubernetes master node
 
-Be careful as **the last two commands take the current user name**, which is not necessarily _media_.
+Be careful as the last two commands consider you will be doing the deployment with the **currently logged in user**.
 
 ```shell
 cd ~/CDN-Transcode-Sample
 sudo -E ./script/Kubernetes_setup_master.sh
 sudo sed -i '/- kube-apiserver/a\\    - --service-node-port-range=1-65535' /etc/kubernetes/manifests/kube-apiserver.yaml
 mkdir ~/.kube &>/dev/null
-sudo chown media:media /home/media/.kube/
+sudo chown $USER:$USER ~/.kube/
 ```
 
 ### 1. Start the service
