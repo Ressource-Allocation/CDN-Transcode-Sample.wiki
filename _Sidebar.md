@@ -16,3 +16,7 @@
 
 1. [Transcoding command](https://github.com/Ressource-Allocation/CDN-Transcode-Sample/wiki/Transcoding-command)
 2. [Transcoded content storage](https://github.com/Ressource-Allocation/CDN-Transcode-Sample/wiki/Transcoded-content-storage)
+
+### II. Cluster
+
+1. [Architecture]()
