@@ -19,4 +19,4 @@
 
 ### II. Cluster
 
-1. [Architecture]()
+1. [Architecture](https://github.com/Ressource-Allocation/CDN-Transcode-Sample/wiki/Cluster-architecture)
