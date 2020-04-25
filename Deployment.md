@@ -50,7 +50,7 @@ cd ~/CDN-Transcode-Sample
 sudo -E ./script/Kubernetes_setup_master.sh
 sudo sed -i '/- kube-apiserver/a\\    - --service-node-port-range=1-65535' /etc/kubernetes/manifests/kube-apiserver.yaml
 mkdir ~/.kube &>/dev/null
-sudo chown $USER:$USER ~/.kube/
+sudo chown -R $USER:$USER ~/.kube/
 ```
 
 ### 1. Start the service
