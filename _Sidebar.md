@@ -4,13 +4,12 @@
 
 ## Deployment
 
-[Steps](https://github.com/Ressource-Allocation/CDN-Transcode-Sample/wiki/Deployment)
-
-[Deployment configuration](https://github.com/Ressource-Allocation/CDN-Transcode-Sample/wiki/Deployment-configuration)
+1. [Steps](https://github.com/Ressource-Allocation/CDN-Transcode-Sample/wiki/Deployment)
+2. [Deployment configuration](https://github.com/Ressource-Allocation/CDN-Transcode-Sample/wiki/Deployment-configuration)
 
 ## Observations
 
-[Index](https://github.com/Ressource-Allocation/CDN-Transcode-Sample/wiki/Observations)
+[Preamble](https://github.com/Ressource-Allocation/CDN-Transcode-Sample/wiki/Observations)
 
 ### I. Transcoding
 
@@ -21,3 +20,8 @@
 
 1. [Architecture](https://github.com/Ressource-Allocation/CDN-Transcode-Sample/wiki/Cluster-architecture)
 2. [Containers list](https://github.com/Ressource-Allocation/CDN-Transcode-Sample/wiki/Cluster-containers)
+
+## Modifications (WIP)
+
+1. [Upload Offline](https://github.com/Ressource-Allocation/CDN-Transcode-Sample/wiki/Upload-offline)
+2. [Clear streams](https://github.com/Ressource-Allocation/CDN-Transcode-Sample/wiki/Clear-streams)
