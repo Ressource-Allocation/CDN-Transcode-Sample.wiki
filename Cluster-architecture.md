@@ -58,6 +58,8 @@ _[WIP] Something, somewhere, is mounting volumes onto it._
 | dash | <repository>/volume/video/dash | /var/www/dash |
 | hls | <repository>/volume/video/hls | /var/www/hls |
 
+`archive` is the "source" folder, where videos are before being transcoded. After transcoding, chunks are stored in `dash` and `hls` folder-
+
 When deployed, it is executed with the command `bash -c /home/main.py`.
 This executes [`/xcode-server/software/main.py`](https://github.com/Ressource-Allocation/CDN-Transcode-Sample/blob/master/xcode-server/software/main.py) in the foreground and keeps the CT alive until it is manually stopped (infinite loop).  
 The service's role is to transcode a video when the associated stream (DASH or HLS) is requested. For more information on the transcoding process, refer to the pages related to transcoding of the [Observation section](https://github.com/Ressource-Allocation/CDN-Transcode-Sample/wiki/Observations).
