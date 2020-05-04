@@ -54,7 +54,7 @@ _[WIP] Something, somewhere, is mounting volumes onto it._
 
 | Name | Host path | Mount path |
 |---------|-----------------------------------|------------------|
-| archive | <repository>/volume/video/archive | /var/www/archive |
+| archive | <repository>/volume/video/archive | /var/www/archive (here are the mp4 and thumbnail files) |
 | dash | <repository>/volume/video/dash | /var/www/dash |
 | hls | <repository>/volume/video/hls | /var/www/hls |
 
