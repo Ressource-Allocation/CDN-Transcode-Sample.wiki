@@ -37,7 +37,7 @@ The key factors which will be measured and used to compare these two cases are t
 The CPU alone will be handling calculations for managing clients’ requests and transcoding the content. The system load is a measure of the amount of computational work that a computer system performs. More CPU power means higher costs, more generated heat and more electrical power consumed.
 - **Storage used**<br/>
 The content must be stored and takes a lot of space. Data storage takes a lot of physical space, electrical power and must be maintained regularly.
-- **Bandwidth**<br/>
+- **Bandwidth use**<br/>
 As content is delivered to the clients via the network, its size may vary depending on its characteristics (resolution, framerate, encoding, etc.) and therefore, the bandwidth used for the streaming process.
 - **Quality of Experience**<br/>
 The QoE is the measure of the delight or annoyance of a customer's experiences with a service. This is generally a holistic measure which cannot be rationally quantified, however we chose here to focus on two parameters:
