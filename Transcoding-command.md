@@ -38,11 +38,3 @@ _- written on March 19, 2020_
 
 [`main.py`]: https://github.com/Ressource-Allocation/CDN-Transcode-Sample/blob/master/xcode-server/software/main.py
 [`abr_hls_dash.py`]: https://github.com/Ressource-Allocation/CDN-Transcode-Sample/blob/master/xcode-server/software/abr_hls_dash.py
-
-
-`ovc_software_transcode_service`: handles vod service (not live) and realizes transcoding ... bla bla ==> NEED FOR A SCHEMA.
-Mettre en évidence dans le schéma le volume et les conteneurs qui l'utilise.
-
-# TODO:
-Ajouter un schéma
-
