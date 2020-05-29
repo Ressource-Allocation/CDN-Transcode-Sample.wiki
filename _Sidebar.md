@@ -25,5 +25,5 @@
 
 [Preamble](https://github.com/Ressource-Allocation/CDN-Transcode-Sample/wiki/Modifications)
 
-### I. [Upload Offline](https://github.com/Ressource-Allocation/CDN-Transcode-Sample/wiki/Upload-offline)
-### II. [Clear streams](https://github.com/Ressource-Allocation/CDN-Transcode-Sample/wiki/Clear-streams)
+1. [Upload Offline](https://github.com/Ressource-Allocation/CDN-Transcode-Sample/wiki/Upload-offline)
+2. [Clear streams](https://github.com/Ressource-Allocation/CDN-Transcode-Sample/wiki/Clear-streams)
