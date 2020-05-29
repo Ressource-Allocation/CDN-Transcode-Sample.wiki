@@ -1,0 +1,2 @@
+Our objectif is to monitor all services that are used in different VOD plateform. To ensure this monitoring, we need some functionality that was not in the initial project. 
+At the moment, we have add two new functionality. We can now transcode offline a video and delete all video who has been transcode already.
