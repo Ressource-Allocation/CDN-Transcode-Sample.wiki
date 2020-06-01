@@ -3,7 +3,7 @@ To create this one, we create a new endpoint and a new button on the website.
 
 ## How we add it:
 
-file:///home/diabord/Documents/TSP/cassiop/upload-offline.pdf
+
 
 ## How to use it: 
 
