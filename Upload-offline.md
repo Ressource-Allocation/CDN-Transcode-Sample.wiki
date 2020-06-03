@@ -3,7 +3,7 @@ To create this one, we create a new endpoint and a new button on the website.
 
 ## How we added it
 
-
+![](https://github.com/Ressource-Allocation/CDN-Transcode-Sample/blob/master/doc/diagrams/upload-offline.png)
 
 ## How to use it 
 
