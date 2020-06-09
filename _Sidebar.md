@@ -30,5 +30,7 @@
 
 ## Research (WIP)
 
-1. [Measurements](Measurements)
+[Preamble](Research)
+
+1. [Method](Method)
 2. [Analysis and conclusion](Analysis)
