@@ -15,7 +15,7 @@ The goal with this project is to edit the source code and add the following feat
 
 In 2018, more than 50% of the Internet's downstream traffic was dedicated to video content<sup>[1]</sup>. The number of content broadcasters, or content providers, such as Netflix, YouTube, Amazon Prime Video, is growing rapidly, and with the necessary resources in the core network to meet the growing demand for bandwidth. At the same time, the use of containerization to rapidly deploy and scale up programs developed as microservices is becoming more widespread. This practice allows for greater flexibility because the dependency of microservices on other programs is greatly reduced through the use of APIs, which guarantees a very high degree of flexibility in programming.. One of the most commonly used tools for setting up this kind of infrastructure is called Docker, an open-source solution that has been widely adopted by the industry.
 
-![Edge computing infrastructure](https://upload.wikimedia.org/wikipedia/commons/b/bf/Edge_computing_infrastructure.png)<br/>
+![Edge computing infrastructure](https://upload.wikimedia.org/wikipedia/commons/b/bf/Edge_computing_infrastructure.png)  
 **Figure 1** - Edge computing infrastructure
 
 Thanks to the flexibility of microservices and in order to free up resources in the core network, the infrastructure generally adopted is **edge computing**. It consists in decentralizing part of the computing and storage units at the edge of the network, at the border of the access network. This reduces latency and frees up bandwidth in the core network.
@@ -33,18 +33,18 @@ Edge nodes being restricted in terms of resources, conversely to the cloud part 
 
 The key factors which will be measured and used to compare these two cases are the following:
 
-- **CPU load**<br/>
+- **CPU load**  
 The CPU alone will be handling calculations for managing clients’ requests and transcoding the content. The system load is a measure of the amount of computational work that a computer system performs. More CPU power means higher costs, more generated heat and more electrical power consumed.
-- **Storage used**<br/>
+- **Storage used**  
 The content must be stored and takes a lot of space. Data storage takes a lot of physical space, electrical power and must be maintained regularly.
-- **Bandwidth used**<br/>
+- **Bandwidth used**  
 As content is delivered to the clients via the network, its size may vary depending on its characteristics (resolution, framerate, encoding, etc.) and therefore, the bandwidth used for the streaming process.
-- **Quality of Experience**<br/>
+- **Quality of Experience**  
 The QoE is the measure of the delight or annoyance of a customer's experiences with a service. This is generally a holistic measure which cannot be rationally quantified, however we chose here to focus on two parameters:
   1. Image resolution: The better the streamed resolution, the better the quality of experience.
   2. Buffer length: In streaming applications, the buffer is the locally available content’s data. When the buffer is empty, the client pauses and waits for enough data to be received before resuming (_re-buffering_), which impacts negatively the user experience.
 
-![Edge Computing CDN - Simple Architecture](https://raw.githubusercontent.com/Ressource-Allocation/CDN-Transcode-Sample/master/doc/diagrams/EC-CDN-simple-architecture.png)<br/>
+![Edge Computing CDN - Simple Architecture](https://raw.githubusercontent.com/Ressource-Allocation/CDN-Transcode-Sample/master/doc/diagrams/EC-CDN-simple-architecture.png)  
 **Figure 2** - General infrastructure
 
 These experiments will be made on the edge node of a minimal edge computing CDN infrastructure composed of one cloud node and one edge node (Figure 2). The first one will contain the entire library though its bandwidth to the clients will be limited, as in real-life applications. The edge node will not be restricted in terms of bandwidth but it will only have the most popular content of the library.
