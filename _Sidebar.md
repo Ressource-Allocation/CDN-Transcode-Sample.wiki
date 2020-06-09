@@ -1,31 +1,34 @@
 ## Project
 
-[Home](https://github.com/Ressource-Allocation/CDN-Transcode-Sample/wiki)
+[Home](../)
 
 ## Deployment
 
-1. [Steps](https://github.com/Ressource-Allocation/CDN-Transcode-Sample/wiki/Deployment)
-2. [Deployment configuration](https://github.com/Ressource-Allocation/CDN-Transcode-Sample/wiki/Deployment-configuration)
+1. [Steps](../Deployment)
+2. [Deployment configuration](../Deployment-configuration)
 
-## Observations
+## Project analysis
 
-[Preamble](https://github.com/Ressource-Allocation/CDN-Transcode-Sample/wiki/Observations)
+[Preamble](../Project-analysis)
 
 ### I. Transcoding
 
-1. [Transcoding command](https://github.com/Ressource-Allocation/CDN-Transcode-Sample/wiki/Transcoding-command)
-2. [Transcoded content storage](https://github.com/Ressource-Allocation/CDN-Transcode-Sample/wiki/Transcoded-content-storage)
+1. [Transcoding command](../Transcoding-command)
+2. [Transcoded content storage](../Transcoded-content-storage)
 
 ### II. Cluster (WIP)
 
-1. [Architecture](https://github.com/Ressource-Allocation/CDN-Transcode-Sample/wiki/Cluster-architecture)
-2. [Containers list](https://github.com/Ressource-Allocation/CDN-Transcode-Sample/wiki/Cluster-containers)
+1. [Architecture](../Cluster-architecture)
+2. [Containers list](../Cluster-containers)
 
 ## Modifications (WIP)
 
-[Why theses modifications](https://github.com/Ressource-Allocation/CDN-Transcode-Sample/wiki/Modifications)
+[Preamble](../Modifications)
 
-1. [Upload Offline](https://github.com/Ressource-Allocation/CDN-Transcode-Sample/wiki/Upload-offline)
-2. [Clear streams](https://github.com/Ressource-Allocation/CDN-Transcode-Sample/wiki/Clear-streams)
+1. [Upload Offline](../Upload-offline)
+2. [Clear streams](../Clear-streams)
 
-## Measures (WIP)
+## Research (WIP)
+
+1. [Measurements](../Measurements)
+2. [Analysis and conclusion](../Analysis)
