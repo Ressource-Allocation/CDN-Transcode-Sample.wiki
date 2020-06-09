@@ -17,6 +17,16 @@ We initially planned on measuring **two more parameters client-side**, however w
 
 The measurement procedure used scripts for starting and stopping the different tools. They can be found in the `research/scripts/` directory.
 
+### nmon for Linux
+
+The measures taken server-side are obtained using the **nmon** utility ([official website](http://nmon.sourceforge.net)).
+You can install it easily via your host's package manager.
+
+You can see in the `monitor.sh` script we set the monitoring frequency to 1 every second with the `-s` flag and the number of counters to `6000` with `-c`.
+You will probably need to stop the monitoring manually or change these values.
+
+The output CSV is not easy to manipulate, we recommend using [NMON Visualizer](https://nmonvisualizer.github.io/nmonvisualizer/) for previewing and exporting the relevant data.
+
 ### Scripts
 
 #### Dependencies
@@ -24,7 +34,7 @@ The measurement procedure used scripts for starting and stopping the different t
 They need some tools to be installed on your personal machine (running GNU/Linux) and on the running master node (host).
 
 - Host
-  - **nmon** (see below)
+  - **nmon** (see above)
 - PC
   - **curl** for making HTTP requests to the host
   - **jq** for translating the response into readable JSON
@@ -74,13 +84,3 @@ _1 parameter corresponding to the name of the measurement your taking_
 Use it to timestamp actions such as _launching the video clients_ or _taking another sip of coffee_.
 Each time you use the command with the same parameter, a `date` timestamp is added in a file called <parameter>.times.
 The point is for it to be quick to use to be as accurate as manually timestamping can be.
-
-### nmon for Linux
-
-The measures taken server-side are obtained using the **nmon** utility ([official website](http://nmon.sourceforge.net)).
-You can install it easily via your host's package manager.
-
-You can see in the `monitor.sh` script we set the monitoring frequency to 1 every second with the `-s` flag and the number of counters to `6000` with `-c`.
-You will probably need to stop the monitoring manually or change these values.
-
-The output CSV is not easy to manipulate, we recommend using [NMON Visualizer](https://nmonvisualizer.github.io/nmonvisualizer/) for previewing and exporting the relevant data.
