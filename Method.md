@@ -1,8 +1,6 @@
-## Method
-
 The measurement procedure used scripts for starting and stopping the different tools. They can be found in the `research/scripts/` directory.
 
-### nmon for Linux
+## nmon for Linux
 
 The measures taken server-side are obtained using the **nmon** utility ([official website](http://nmon.sourceforge.net)).
 You can install it easily via your host's package manager.
@@ -12,9 +10,9 @@ You will probably need to stop the monitoring manually or change these values.
 
 The output CSV is not easy to manipulate, we recommend using [NMON Visualizer](https://nmonvisualizer.github.io/nmonvisualizer/) for previewing and exporting the relevant data.
 
-### Scripts
+## Scripts
 
-#### Dependencies
+### Dependencies
 
 They need some tools to be installed on your personal machine (running GNU/Linux) and on the running master node (host).
 
@@ -32,13 +30,13 @@ export HST=<host IP or DN>
 export USR=<user for connecting to host via ssh>
 ```
 
-#### playlist.sh and clear.sh
+### playlist.sh and clear.sh
 
 _no parameter_
 
 Use these scripts to respectively print the playlist and the transcoding status of the streams available, and clearing the chunks of all transcoded streams in the playlist.
 
-#### monitor.sh
+### monitor.sh
 
 _1 parameter of the following values: start/stop/download_
 
@@ -48,7 +46,7 @@ _1 parameter of the following values: start/stop/download_
 
 Use it to control nmon remotely or download the resulting CSV file.
 
-#### client.sh
+### client.sh
 
 _2 parameters: the first is the number of clients to start, the second is the url of the stream (starting with `dash/` or `hls/`)_
 
@@ -58,7 +56,7 @@ _2 parameters: the first is the number of clients to start, the second is the ur
 
 Use it to launch a desired amount of VLC instances playing the role of the clients watching the given stream.
 
-#### time.sh
+### time.sh
 
 _1 parameter corresponding to the name of the measurement your taking_
 
