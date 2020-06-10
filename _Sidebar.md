@@ -1,6 +1,6 @@
 ## Project
 
-[Home](.)
+[Home](Home)
 
 ## Deployment
 
