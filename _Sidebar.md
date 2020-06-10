@@ -27,4 +27,7 @@
 ## [Research](Research)
 
 1. [Method](Method)
-2. [Analysis and conclusion](Analysis)
+2. [Analysis](Analysis)
+3. [Conclusion](Analysis-conclusion)
+
+## [Comments on the project](Comments-on-the-project)
