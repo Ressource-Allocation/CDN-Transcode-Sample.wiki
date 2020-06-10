@@ -30,4 +30,4 @@
 2. [Analysis](Analysis)
 3. [Conclusion](Analysis-conclusion)
 
-## [Comments on the project](Comments-on-the-project)
+## [Comments on the project](Comments-on-the-current-state-of-the-project)
