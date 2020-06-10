@@ -4,7 +4,9 @@
 
 ## Deployment
 
-1. [Steps](Deployment)
+[Preamble](Deployment)
+
+1. [Steps](Steps)
 2. [Deployment configuration](Deployment-configuration)
 
 ## Project analysis
@@ -17,6 +19,8 @@
 2. [Transcoded content storage](Transcoded-content-storage)
 
 ### II. Cluster (WIP)
+
+[Preamble](Cluster)
 
 1. [Architecture](Cluster-architecture)
 2. [Containers list](Cluster-containers)
