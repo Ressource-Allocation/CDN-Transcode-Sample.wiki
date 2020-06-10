@@ -1,0 +1,1 @@
+We analyzed the project's structure, code and functioning.
