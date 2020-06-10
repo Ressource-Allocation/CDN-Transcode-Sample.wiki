@@ -1,0 +1,1 @@
+We studied how the transcoding is operated with a focus on the transcoding command and where the chunks are stored.
