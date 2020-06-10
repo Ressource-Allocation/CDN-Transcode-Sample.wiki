@@ -1,0 +1,2 @@
+Our fork is different from the original project which is also missing a clear and simple guide for deploying it on one's own infrastructure.
+We therefore decided to specify the procedure we followed to deploy, configure and initialize our project.
