@@ -5,9 +5,10 @@ _[Go to the wiki of the original project](https://github.com/OpenVisualCloud/CDN
 The goal with this project is to edit the source code and add the following features in order to take measures for research purposes:
 
 1. Transcoding modes
-    - Offline: Automatically transcode the library in every configurations
-    - Online: Transcode the video on-demand in the requested configuration (no cache)
+    - Offline: Automatically transcode the video in all the available representations (aka resolutions), directly when it is ingested by the CDN, and permanently store of these representations.
+    - Online: Store only the best resolutions and transcode the video on-the-fly, when a client is watching it. In this way we save storage but we need more CPU
 2. Switch mode
+    aa: ??
 
 ***
 
