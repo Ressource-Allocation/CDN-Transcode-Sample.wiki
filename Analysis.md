@@ -6,8 +6,8 @@ The difference between the scenarios lies in the transcoding mode the server was
 
 - In **Sc1**, the video was not transcoded when it was requested by the clients, it was transcoded on-the-fly while they were watching it.
 Afterwards, the transcoded video was removed from storage in order to conduct the same experiment again (the removal function is explained in the [Clear streams](Clear streams) section).
-- In **Sc2**, the video was already transcoded and available on the server's storage when the clients requested it.
-The content was broadcasted entirely and then the clients disconnected before starting another experiment.
+- In **Sc2**, the video was already transcoded and available on the server's storage in the representations when the clients requested it.
+The content was streamed entirely and then the clients disconnected before starting another experiment.
 
 Here are the curves we expected to obtain.
 
