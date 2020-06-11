@@ -14,9 +14,15 @@ Here are the curves we expected to obtain.
 ![Expected measures]  
 **Figure 1** - Expected measures
 
+
+To avoid biased results, we perform 4 experiments each time, i.e., we perform video streaming 4 times and we keep the measurements for all the 4 experiments, named M1, M2, M3, M4.
+
+## Computation setup
+**aa: Il est important de spécifier la configuration de votre machine virtuelle, parce que ces mesures peuvent être différente avec une machine plus ou moins puissante.**
+
 ## Scenario 1 (online transcoding)
 
-### Expectations
+### Expected results
 
 In this scenario, we expect to see the used storage space to increase progressively while the video is being transcoded.
 In this regard, the CPU load should be high during this period as transcoding necessitates important calculations.
@@ -32,6 +38,12 @@ Considering our expectations, we virtually separated each experiment into 4 step
 4. Clients finish the video
 
 Using the `time.sh` script (cf. [Method](Method#timesh)), we timestamped the 1st, 3rd and 4th steps in order to correlate these events with what the results will show.
+
+Observe that when the server starts transcoding, it transcodes all the chunks of a video, not just the chunks adjacent to the ones requested by the client.
+
+**aa: Est le paragraphe ci-dessus correct?**
+
+
 
 ### Curves
 
@@ -58,6 +70,7 @@ As expected, the used space increases progressively after the clients requested 
 The stair-shaped curve can be explained by two factors: the fact the video is transcoded into multiple chunks or that the variation is so small the tool we used could not be more precise than a hundredth of a percent.
 This second one seems more likely as there would be more chunks than we see _stairs_.
 
+
 #### Network out (kbps)
 
 ![Sc1_M1-4_NetOut]  
@@ -75,7 +88,7 @@ All the experiments start with an important outgoing data transfer: as the first
 ![Sc1_M1_NetOut and CPU against Time]  
 **Figure 5** - Network out in kbps and CPU load in % from the 1st experiment
 
-Both curves are highly correlated, there is no doubt there is a causality between the CPU processing the video and the server sending high amount of data.
+Both curves are highly correlated, there is no doubt there is some correlation between the CPU processing the video and the server sending high amount of data.
 It is important to note the CPU load increases before the first peak of network write.
 Indeed, the chunks need to be created before they can be sent.
 
@@ -87,8 +100,8 @@ This is not surprising as the server only deals with the clients demand when it 
 ![Sc1_M1_DiskUsage and CPU against Time]  
 **Figure 6** - Disk usage in % and CPU load in % from the 1st experiment
 
-The DiskUsage and CPU are really correlate. When the video have to be transcode and given at the user at the same time, disk usage plateaus at a max.
-Then, for each time the server need to send chunk, we have little spike.
+The DiskUsage and CPU are really correlate. When the video has to be transcoded and given at the user at the same time, disk usage plateaus at a max.
+Then, for each time the server need to send chunk, we have little spikes.
 
 #### Disk usage & Network out
 
@@ -101,8 +114,8 @@ Then, for each time the server need to send chunk, we have little spike.
 
 ### Expectations
 
-At the opposite of the first scenario, we expected the storage usage stay at the same level during and after the test phase. This idea is link as the fact that offline transcoding have video chunk already transcode.
-Concerning the bandwidth, we expected to be able to correlate the curve with the buffer length of the clients, however, as we did not measure it, we can only expect to see intense traffic activity in the beginning and much less in the end as the clients would have downloaded all the chunks
+Opposite to the first scenario, we expected the storage usage stay at the same level during and after the test phase. Indeed, when transcoding occurs offline, all chunks are already transcoded, before any client starts playin a video.
+Concerning the bandwidth, we expected to be able to correlate the curve with the buffer length of the clients, however, as we did not measure it, we can only expect to see intense traffic activity in the beginning and much less in the end as the clients would have downloaded all the chunks. As for the bandwidth, we do not expect any difference with the scenario 1 (transcoding online).
 
 ### Steps
 
@@ -116,7 +129,7 @@ They were adjusted horizontally to have the event “Clients request the video�
 ![Sc2_M1-4_CPU]  
 **Figure 8** - CPU load in % from the 4 experiments
 
-As the fact that video is already transcode, we don’t have any huge spike of CPU load. However, there is some small spike, we think this is due to video chunk send at client.
+Since the video is already transcode, we don’t have any huge spike of CPU load. However, there is some small spike, we think this is due to video chunk sent to the client.
 
 #### Disk usage (%)
 
@@ -133,7 +146,11 @@ As predicted, the curve of this diagram is perfectly flat. This is totally logic
 Packets are sent from the server all along the duration of the viewing.
 The shapes of the four curves are very similar, however, we can see some peaks appear at different time.
 
-All the experiments start with an important outgoing data transfer: as the first chunks are being sent and the clients’ buffers are filling, the demand can be important.
+All the experiments start with a big outgoing data transfer: as the first chunks are being sent and the clients’ buffers are filling, the demand can be large.
+
+It would take further investigation to understand why the bandwidth consumption is different than in the scenario 1 (transcoding on-the-fly). One hypothesis is that in scenario 1, there may be cases where the client request a chunk, but that transcoded chunk is not yet available and is sent with a certain delay. This smooths out bandwidth peaks in the scenario 1. On the contrary, in this scenario, all chunk are available and transcoded and they can be sent back to clients immediately after they requested them. Therefore, all chunks that clients request at the beginning to fill their empty buffers are immediately sent at the beginning and constitute the first peak. Then the buffers are sufficiently filled, and the number of chunks sent over the networks is reduced.
+
+**aa: Êtes vous d'accord avec le paragraphe ci-dessus?**
 
 ### Parameters superposition
 
