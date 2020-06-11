@@ -4,8 +4,8 @@ We defined two scenarios in order to compare the two different transcoding modes
 The goal is to capture the evolution of three parameters (CPU, disk usage and bandwidth) through time while five clients are watching the same video.
 The difference between the scenarios lies in the transcoding mode the server was:
 
-- In **Sc1**, the video was not transcoded when it was requested by the clients, it was transcoded in real time while they were watching it.
-Afterwards, the transcoded video was erased from storage in order to conduct the same experiment again (function explain in the [Clear streams](Clear streams) section).
+- In **Sc1**, the video was not transcoded when it was requested by the clients, it was transcoded on-the-fly while they were watching it.
+Afterwards, the transcoded video was removed from storage in order to conduct the same experiment again (the removal function is explained in the [Clear streams](Clear streams) section).
 - In **Sc2**, the video was already transcoded and available on the server's storage when the clients requested it.
 The content was broadcasted entirely and then the clients disconnected before starting another experiment.
 
