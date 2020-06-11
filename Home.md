@@ -1,6 +1,6 @@
-This is the wiki for Ressource-Allocation's fork of _CDN-Transcode-Sample_ by OpenVisualCloud.
+This is the wiki for our Ressource-Allocation's fork of _CDN-Transcode-Sample_ by OpenVisualCloud.
 
-_[Go to the original wiki](https://github.com/OpenVisualCloud/CDN-Transcode-Sample/wiki)_
+_[Go to the wiki of the original project](https://github.com/OpenVisualCloud/CDN-Transcode-Sample/wiki)_
 
 The goal with this project is to edit the source code and add the following features in order to take measures for research purposes:
 
