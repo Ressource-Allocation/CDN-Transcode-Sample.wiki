@@ -18,6 +18,8 @@ We added a new node<sup>[1]</sup> to enable the software to perform transcoding 
 ![](https://github.com/Ressource-Allocation/CDN-Transcode-Sample/raw/master/doc/diagrams/upload-offline.png)<br/>
 **Figure 2** - Sequence diagram upload offline transcoding
 
+**aa: Il y a un petit souci de charactères qui se chevauchent dans la partie basse de la figure**
+
 ## How to use it 
 
 When you want to upload a video, you have now two buttons. Simply click on the upload offline.
