@@ -11,7 +11,10 @@ To create this one, we create a new endpoint and a new button on the main webpag
 
 We added a new node<sup>[1]</sup> to enable the software to perform transcoding offline. Despite this new node, the code is the same as the online transcoding one. We check first create a new Zookeper (ZK) state node to know in which state the video is (pending, process or ). If the video isn't processed, it automatically starts transcoding for DASH. At the end, the ZK State changes, and he close the ZKState node.
 
-**aa: What is the name of the node? What does the node precisely mean in this context? Does it mean "docker image" or something else? Who is the "he" mentioned in the previous paragraph? What is the <sup>[1]</sup>? To what does it refer?**
+** Qu'est-ce que le "node"? S'agit-t-il de quelque chose de Zookeper? Dans ce cas là, je vous prie de jamais dire "node", parce que c'est un substantif trop ambigu et générique, et dire toujour "Zookeper node", si c'est le cas.
+**
+
+**aa: Who is the "he" mentioned in the previous paragraph? What is the <sup>[1]</sup>? To what does it refer?**
 
 
 
