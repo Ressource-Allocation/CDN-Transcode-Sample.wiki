@@ -1,4 +1,4 @@
-To able some test, like the one dealing with offline transcoding, we need to clean all video file.
+To enable some test, like the one dealing with offline transcoding, we need from time to time to remove all the transcoded videos.
 
 ![](https://github.com/Ressource-Allocation/CDN-Transcode-Sample/raw/master/doc/diagrams/screenshot_clear.png)<br/>
 **Figure 1** -
