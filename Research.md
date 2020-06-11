@@ -1,4 +1,6 @@
-The goal of this research is to determine an optimal transcoding configuration for an edge node running in a content provider CDN.
+**aa: Je changerais le titre en "Evaluation"**
+
+The goal of this evaluation campaign is to determine an optimal transcoding configuration for an edge node running a CDN.
 During the conducted experiences we measured **three parameters on the server** (thus the edge node).
 
 - **CPU load**  
@@ -11,4 +13,4 @@ Data storage takes a lot of physical space, electrical power and must be maintai
 - **Bandwidth used**  
 As content is delivered to the clients via the network, its size may vary depending on its characteristics (resolution, framerate, encoding, etc.) and therefore, the bandwidth used for the streaming process.
 
-We initially planned on measuring **two more parameters client-side**, however we could not manage to generate a DASH manifest which would allow clients to effectively apply their [ABR logic](https://github.com/Dash-Industry-Forum/dash.js/wiki/ABR-Logic) until the end of the project (cf. [this issue](https://github.com/OpenVisualCloud/CDN-Transcode-Sample/issues/140)).
+We initially planned on measuring **two more parameters client-side**, however we could not manage to generate a DASH manifest which would allow clients to effectively apply their [ABR logic](https://github.com/Dash-Industry-Forum/dash.js/wiki/ABR-Logic) until the end of the project. We raised a relative [issue](https://github.com/OpenVisualCloud/CDN-Transcode-Sample/issues/140) to the original project developers and they provided us with a patch.
