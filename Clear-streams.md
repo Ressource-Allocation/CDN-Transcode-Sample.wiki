@@ -16,4 +16,4 @@ This is a totally new functionality. To create this one, we take the name of all
 
 Simply click on the appropriate button to delete all transcoded video. When the clear is complete, you will see all video cleared in the result field.
 
-** aa: quel est le nom du bouton? **
+**aa: quel est le nom du bouton?**
