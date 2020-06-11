@@ -19,4 +19,4 @@ We added a new node<sup>[1]</sup> to enable the software to perform transcoding 
 
 When you want to upload a video, you have now two buttons. Simply click on the upload offline.
 
-aa: Please write the name of these two buttons
+**aa: Please write the name of these two buttons**
