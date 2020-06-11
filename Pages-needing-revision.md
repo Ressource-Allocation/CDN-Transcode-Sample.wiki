@@ -1,3 +1,3 @@
-Cluster architecture
-Steps
-Upload offline
+* Cluster architecture
+* Steps
+* Upload offline
