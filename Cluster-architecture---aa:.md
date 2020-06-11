@@ -7,7 +7,7 @@ The docker cluster being deployed here can be represented this way.
 
 In brief, CDN takes the role of the web server: it provides a web page to clients from where they can decide to play the video, and also send the various video chunks. The actual transcoding is performed by VoD. Indeed, in the online-transcoding configuration, while providing video chunks to the client, CDN instructs VoD to transcode. To do so, it sends appropriate messages via the messaging functions provided by Zookeper. In the offline-transcoding mode, that we added in this fork of the project, we also rely on VoD to transcode the video chunks.
 
-**aa: Est ce que j'ai écrit ci-dessus correct?**
+**aa: Est le paragraphe ci-dessus correct?**
 
 ### Redis service
 
