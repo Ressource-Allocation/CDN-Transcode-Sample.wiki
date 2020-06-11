@@ -2,7 +2,7 @@ These are the steps we follow to deploy our instance of the CDN. They are all ta
 
 ## Requirements
 
-We are using an **Ubuntu Server 18.04** virtual machine with **8 cpu** cores, **8GB** of RAM and no graphics card.
+We are using an **Ubuntu Server 18.04** virtual machine with **8 cpu** cores, **8GB** of RAM and no graphics card. 
 We are executing these steps from a sudo-authorized user named _media_, created by the **root user** like so.
 
 ```shell
@@ -45,6 +45,8 @@ make
 
 Be careful as the last two commands consider you will be doing the deployment with the **currently logged in user**.
 
+**aa: Je n'ai pas compris ce que vous voulez dire ..**
+
 ```shell
 cd ~/CDN-Transcode-Sample
 sudo -E ./script/Kubernetes_setup_master.sh
@@ -60,7 +62,7 @@ cd ~/CDN-Transcode-Sample/build
 sudo make start_kubernetes
 ```
 
-Our configuration can be found [here](https://github.com/Ressource-Allocation/CDN-Transcode-Sample/wiki/Deployment-configuration).
+The output we got from these operations can be found [here](https://github.com/Ressource-Allocation/CDN-Transcode-Sample/wiki/Deployment-configuration).
 
 ### 2. Stop the service
 
