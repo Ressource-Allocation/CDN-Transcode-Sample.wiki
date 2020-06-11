@@ -19,6 +19,10 @@ Redis is an in-memory data structure project implementing a distributed, in-memo
 It is executed from the latest [official Zookeeper image](https://hub.docker.com/_/zookeeper) from the Docker Hub.  
 Apache Zookeeper is essentially a service for distributed systems offering a hierarchical key-value store, which is used to provide a distributed configuration service, synchronization service, and naming registry for large distributed systems.<sup>[2]</sup>
 
+In this project, Zookeper is used to keep some _state_ information. For instance, Zookeper keeps track, for each video, whether it has already been transcoded, or is it currently being transcoded, etc.
+
+**aa: Est mon paragraphe précédent correct?**
+
 ### Kafka service
 
 It is executed from the latest [Kafka image](https://hub.docker.com/r/wurstmeister/kafka) from the Docker Hub.  
