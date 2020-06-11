@@ -1,3 +1,6 @@
+**aa: Je changerai le titre: "Ingest videos and transcode offline"**
+
+
 The online-transcoding mode was already implemented by the [original project](https://github.com/OpenVisualCloud/CDN-Transcode-Sample/wiki). In this fork we added a function to transcode videos offline, immediately after they are ingested by the CDN.
 To create this one, we create a new endpoint and a new button on the main webpage of our CDN transcode software.
 
