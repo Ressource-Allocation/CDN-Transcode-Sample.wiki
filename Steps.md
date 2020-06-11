@@ -43,10 +43,6 @@ make
 
 ### 0. Setup Kubernetes master node
 
-Be careful as the last two commands consider you will be doing the deployment with the **currently logged in user**.
-
-**aa: Je n'ai pas compris ce que vous voulez dire ..**
-
 ```shell
 cd ~/CDN-Transcode-Sample
 sudo -E ./script/Kubernetes_setup_master.sh
