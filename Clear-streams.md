@@ -5,9 +5,8 @@ To enable some test, like the one dealing with offline transcoding, we need from
 
 ## How we added it
 
-This is a totally new functionality. To create this one, we take the name of all videos, then we check if the video is already transcoded (which is indicated by the Zookeper state == processed) and finally delete the node in zookeeper and remove the stream.
+This is a totally new functionality. To create this one, we take the name of all videos, then we check if the video is already transcoded (which is indicated by the Zookeper state == processed) and finally delete the zookeeper's node and remove the stream.
 
-** aa: quel est "the" node? **
 
 ![](https://github.com/Ressource-Allocation/CDN-Transcode-Sample/raw/master/doc/diagrams/clear.png)<br/>
 **Figure 2** - Clear method
