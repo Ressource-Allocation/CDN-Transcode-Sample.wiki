@@ -9,14 +9,10 @@ To create this one, we create a new endpoint and a new button on the main webpag
 
 ## How we added it
 
-We added a new node<sup>[1]</sup> to enable the software to perform transcoding offline. Despite this new node, the code is the same as the online transcoding one. We check first create a new Zookeper (ZK) state node to know in which state the video is (pending, process or ). If the video isn't processed, it automatically starts transcoding for DASH. At the end, the ZK State changes, and he close the ZKState node.
+We added a new http endpoint to enable the software to perform transcoding offline. Despite this new endpoint, the code is the same as the online transcoding one. We check first create a new Zookeper (ZK) state node to know in which state the video is (pending, process or ). If the video isn't processed, the server automatically starts transcoding for DASH and HLS. At the end, the ZK State changes and closed.
 
-** Qu'est-ce que le "node"? S'agit-t-il de quelque chose de Zookeper? Dans ce cas là, je vous prie de jamais dire "node", parce que c'est un substantif trop ambigu et générique, et dire toujour "Zookeper node", si c'est le cas.
-**
 
 ** aa: Je vous prie d'expliquer qu'est-ce qu'un nœud Zookeper dans la section "Cluster Architecture", quand vous parlez de Zookeper. Ce n'est pas nécessaire que vous soyez exactes, juste vous pouvez écrire ce que vous avez compris (qui évidemment correspond à ce qu'il suffit de comprendre pour faire marcher votre projet). **
-
-**aa: Who is the "he" mentioned in the previous paragraph? What is the <sup>[1]</sup>? To what does it refer?**
 
 
 
