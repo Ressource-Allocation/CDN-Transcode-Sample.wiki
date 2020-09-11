@@ -69,4 +69,9 @@ cd ~/CDN-Transcode-Sample/build
 sudo make stop_kubernetes
 ```
 
-_- last updated on April 25, 2020_
+### 3. Use the service
+Open a browser and go to the address:
+
+```
+https://localhost:8443
+```
