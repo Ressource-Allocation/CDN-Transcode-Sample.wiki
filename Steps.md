@@ -68,3 +68,6 @@ The output we got from these operations can be found [here](https://github.com/R
 cd ~/CDN-Transcode-Sample/build
 sudo make stop_kubernetes
 ```
+
+
+AA: The information about how to launch the CDN and play a video is missing
