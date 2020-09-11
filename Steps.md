@@ -68,10 +68,3 @@ The output we got from these operations can be found [here](https://github.com/R
 cd ~/CDN-Transcode-Sample/build
 sudo make stop_kubernetes
 ```
-
-### 3. Use the service
-Open a browser and go to the address:
-
-```
-https://localhost:8443
-```
