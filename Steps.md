@@ -28,6 +28,8 @@ cd ~/CDN-Transcode-Sample
 sudo -E ./script/install_dependency.sh
 ```
 
+If this does not work, try to manually install Docker, before launching the commands above.
+
 ### 2. Build
 
 This may take a while.
